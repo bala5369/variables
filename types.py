@@ -1,0 +1,29 @@
+Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> a=7
+>>> type(a)
+<class 'int'>
+>>> b=4.5
+>>> type(b)
+<class 'float'>
+>>> c='python'
+>>> type(c)
+<class 'str'>
+>>> d="course"
+>>> type(d)
+<class 'str'>
+>>> e='''codegnan'''
+>>> type(e)
+<class 'str'>
+>>> f=4+8j
+>>> type(f)
+<class 'complex'>
+>>> g=2j+9
+>>> type(g)
+<class 'complex'>
+>>> h=True
+>>> type(h)
+<class 'bool'>
+>>> i=False
+>>> type(i)
+<class 'bool'>
